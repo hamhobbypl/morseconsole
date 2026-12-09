@@ -1,4 +1,4 @@
-## MorseCONSOLE 0.311 
+## MorseCONSOLE 0.313 
 
 ### WinKey CW Transmission
 
