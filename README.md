@@ -1,3 +1,36 @@
+## MorseCONSOLE 0.311 
+
+### WinKey CW Transmission
+
+- Added **WINKEY** alongside **SOUND CARD** and **CAT**, available in **AUTO**, **MANUAL**, and **MACRO** modes.
+- Added WinKey settings for COM port, baud rate, stop bits, WPM, and keyer mode: **Iambic A**, **Iambic B**, **Ultimatic**, and **Semi-Automatic (Bug)**.
+
+### RBN Labels and Station Table
+
+- Added configurable label refresh intervals **RBN OPTIONS**, retention time, and continent filters for transmitting stations.
+- Older RBN labels gradually fade; new reports restore their brightness.
+- Added a **TABLE** button beside **RBN OPTIONS**, displaying CW stations on the current band with callsign, frequency, continent, WPM, SNR, report age, and spotter.
+- Clicking a station tunes the active VFO to its frequency and closes the table.
+
+### Audio Spectrum and CW Tuning
+
+- Added a detected **PEAK** indicator and a red **700 Hz** target marker.
+
+### S-Meter
+
+- Added an orange peak-hold segment that retains the maximum received signal level for approximately two seconds.
+
+### Logger and Contest Exchange
+
+- Added TX exchange configuration with **fixed-value** and **sequential-number** modes.
+- Sequential numbers advance after saving a QSO.
+- Added sent and received exchange data to **ADIF exports** and **LOG4OM forwarding**.
+
+### Macro and Interface Fixes
+
+- Fixed access to empty macro slots, allowing them to be selected and edited.
+
+
 ## MorseCONSOLE 0.288
 
 Changes since version 0.279.
