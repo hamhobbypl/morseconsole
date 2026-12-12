@@ -1,3 +1,26 @@
+# MorseCONSOLE 0.323
+
+## RX audio and decoder
+
+- Added a vertical **RX audio input meter** in dBFS beside the audio spectrum, with peak hold and clipping indication.
+
+## RBN labels and RF verification
+
+- Added an adjustable **RBN RF signal threshold**. Set it to **0** to disable local RF verification.
+- Changed the default threshold to **8**, while preserving saved user settings.
+- Improved label row stability, retention and dragging.
+- New labels can replace older conflicting labels when no space remains.
+- Added frequency guide lines below station labels.
+- Fixed the GPU label frequency axis and label handling when resizing the window.
+
+## FIX Radio control
+
+- Band-change confirmation now checks the requested VFO.
+
+## Window state
+
+- The application now remembers whether it was closed in **normal** or **maximized** window mode.
+
 ## MorseCONSOLE 0.313 
 
 ### WinKey CW Transmission
