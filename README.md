@@ -1,3 +1,10 @@
+# MorseCONSOLE 0.329 — Bug fix
+
+- Fixes unwanted automatic TX exchange values appearing in subsequent normal QSOs.
+- Adds **EXCH SETUP > OFF — normal QSO** to disable automatic exchange filling and serial incrementing. The selection is saved.
+- Manual exchange entry remains available. Empty exchanges are omitted from ADIF and UDP records.
+- Renames the exchange settings buttons to **EXCH SETUP** in both loggers.
+
 # MorseCONSOLE 0.327
 
 ## Updates and About
