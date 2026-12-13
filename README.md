@@ -1,3 +1,22 @@
+# MorseCONSOLE 0.327
+
+## Updates and About
+
+- About automatically checks the official GitHub version and displays the README in a scrollable panel.
+- Removed the manual **CHECK FOR UPDATES** button.
+- Version and README downloads run independently, retry transient connection errors, and log their actual URLs separately.
+- The application checks the official GitHub version after startup and displays a scrollable README when versions differ. Connection failures do not open an error dialog.
+
+## Logging and compatibility
+
+- Added **BAND** to ADIF exports and outgoing UDP QSO records, derived from the QSO frequency, for compatibility testing with **HamConnect**.
+- Simplified the UDP success message for **LOG4OM 2**.
+
+## RBN labels
+
+- Added an independent **WWA** filter for RBN labels. WWA callsigns appear in white without a continent suffix.
+- Added a distinct turquoise color for Antarctica and gray-blue for unknown regions.
+
 # MorseCONSOLE 0.323
 
 ## RX audio and decoder
