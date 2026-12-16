@@ -1,3 +1,14 @@
+# MorseCONSOLE 0.350
+
+- Free edition with all features available without activation or a session time limit.
+- Voluntary PayPal support from the Support menu.
+
+### Remote operation
+
+MorseCONSOLE Remote lets you operate your FT-710 over a local network or VPN without a remote desktop. On the station PC, open **Remote**, select the LAN or VPN interface, and start the server. Enter the server address and eight-character pairing code in the remote client.
+
+The client receives live spectrum data, draws its own waterfall, and shows decoded CW and radio status. It can tune the radio and control settings such as VFO, SPLIT, BK-IN, and RF span. Audio is negotiated automatically and streamed separately over UDP using Opus or PCM.
+
 # MorseCONSOLE 0.337 — Bug fix
 
 - Fixes unwanted automatic TX exchange values appearing in subsequent normal QSOs.
