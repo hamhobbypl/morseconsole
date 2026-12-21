@@ -1,3 +1,26 @@
+# MorseCONSOLE 0.354
+
+## 🧠 NEURO 2.2 – Added a Neural Network CW Decoder
+
+I developed and trained the neural network myself using real-world audio recordings from my **Yaesu FT-710**.
+
+The training process focused on CW recognition under different signal conditions, including:
+
+- Background noise (QRN)
+- Signal fading (QSB)
+- Interference (QRM)
+- Weak signals
+- Varying transmission speeds (WPM)
+- Irregular keying and timing
+
+**NEURO 2.2 is particularly helpful when decoding weak signals and signals affected by noise and interference, where traditional DSP decoding may struggle.**
+
+- Compare Classic DSP and NEURO 2.2 on the same incoming audio. Both decoders keep their text when you switch views. A dot and a highlighted button identify the active view.
+- Classic DSP uses an expanded QSO dictionary to separate common phrases.
+- NEURO 2.2 uses Small 2.2 RC1 with improved word spacing and nine acoustic prosign classes.
+- The neural decoder runs locally.
+- COPY uses the visible transcript. CLEAR resets both decoders.
+
 # MorseCONSOLE 0.350
 
 - Free edition with all features available without activation or a session time limit.
