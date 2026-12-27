@@ -1,3 +1,9 @@
+# MorseCONSOLE 0.360
+
+- HYBRID 1.0 combines Classic DSP and NEURO 2.2 results. Switch between three transcripts while listening. CLEAR resets all three.
+- Yellow RBN FIX highlighting identifies corrected callsigns. Hover over an RBN label to see spot details.
+- Improved the CW macro layout with the side panel open and reduced flicker during transmission.
+
 # MorseCONSOLE 0.354
 
 ## 🧠 NEURO 2.2 – Added a Neural Network CW Decoder
